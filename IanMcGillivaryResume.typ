@@ -1,4 +1,6 @@
-#set page(paper: "us-letter", margin: .60in, footer: align(center)[Open source resume | CI/CD automated | #link("https://github.com/Wiian16/Resume")[github.com/Wiian16/Resume]])
+#set page(paper: "us-letter", margin: .60in, footer: align(
+  center,
+)[Open source resume | CI/CD automated | #link("https://github.com/Wiian16/Resume")[github.com/Wiian16/Resume]])
 
 #set text(
   size: 11pt,
@@ -24,14 +26,14 @@
 ]
 
 #show heading.where(level: 2): it => {
-  underline(it);
+  underline(it)
 }
 
 #show heading: set block(above: .6em)
 
 == Education
 
-*Indiana University,* Bloomington, IN #h(1fr) December 2026
+*Indiana University,* Bloomington, IN #h(1fr) Graduated December 2026
 \
 _Bachelor of Science in Computer Science_ | Major GPA: 3.7
 \
@@ -48,7 +50,7 @@ _Software Engineering Intern_ | Messaging Center of Excellence
 - Completed 26 story points across 16 work items across on-premises Java and AWS Lambda applications, contributing to testing infrastructure, application optimization, and security improvements
 - Redesigned SOAP testing stubs using Spring controllers and resolved 100+ identified security vulnerabilities, improving maintainability and application reliability
 
-*Luddy Makerspaces* -- Bloomington, IN #h(1fr) August 2023 - Present
+*Luddy Makerspaces* -- Bloomington, IN #h(1fr) August 2023 - December 2026
 \
 _Makerspace Technician_
 \
@@ -67,7 +69,7 @@ _Teaching Assistant for CSCI-C Classes_
 \
 *Frameworks/Tools*: Spring, Express.js, Node.js, Docker, Docker Compose, Git
 \
-*Cloud/Systems*: AWS Lambda, S3, CloudWatch, Linux/Unix, Windows, Raspberry Pi, Adruino
+*Cloud/Systems*: AWS Lambda, S3, CloudWatch, Linux/Unix, Windows, Raspberry Pi, Arduino
 \
 *Databases*: PostgreSQL, SQLite, GraphQL
 \
