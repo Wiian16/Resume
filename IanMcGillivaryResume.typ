@@ -65,11 +65,11 @@ _Teaching Assistant for CSCI-C Classes_
 
 == Technical Skills
 
-*Languages*: Java, C, C\#, Python, JavaScript, TypeScript, Rust
+*Languages*: Java, C, C\#, Python, JavaScript, TypeScript, Rust, Kotlin
 \
 *Frameworks/Tools*: Spring, Express.js, Node.js, Docker, Docker Compose, Git
 \
-*Cloud/Systems*: AWS Lambda, S3, CloudWatch, Linux/Unix, Windows, Raspberry Pi, Arduino
+*Cloud/Systems*: AWS Lambda, S3, CloudWatch, Android, Linux/Unix, Windows, Raspberry Pi, Arduino
 \
 *Databases*: PostgreSQL, SQLite, GraphQL
 \
